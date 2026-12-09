@@ -32,7 +32,7 @@
   ],
   "scripts": {
     "build": "tsc",
-    "type-check": "tsc --noEmit",
+    "type-check": "tsc --noEmit --incremental --tsBuildInfoFile node_modules/.cache/tsc/typecheck.tsbuildinfo",
     "test": "vitest run && node --test scripts/*.node-test.mjs",
     "pack": "mkdir -p artifacts && npm pack --pack-destination artifacts",
     "prepublishOnly": "npm run type-check && npm test && npm run build",
