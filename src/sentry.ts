@@ -75,7 +75,7 @@ export function initializePluginSentry(version = '0.0.0-dev'): boolean {
       cookies: false,
       httpHeaders: { request: false, response: false },
       httpBodies: [],
-      queryParams: false,
+      urlQueryParams: false,
       genAI: { inputs: false, outputs: false },
       stackFrameVariables: false,
       frameContextLines: 3,
