@@ -68,7 +68,6 @@ export function initializePluginSentry(version = '0.0.0-dev'): boolean {
     environment: process.env.ORGX_SENTRY_ENVIRONMENT || 'production',
     release: `${PACKAGE_NAME}@${version}`,
     tracesSampleRate: sampleRate(process.env.ORGX_SENTRY_TRACES_SAMPLE_RATE),
-    enableLogs: true,
     sendDefaultPii: false,
     dataCollection: {
       userInfo: false,
